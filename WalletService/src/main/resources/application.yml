@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: wallet-service
+
+  datasource:
+    driver-class-name: com.mysql.jdbc.Driver
+    url: jdbc:mysql://localhost:5506/digital_wallet_system?useSSL=false&createDatabaseIfNotExist=true
+    username: DigitalWalletSystem
+    password: '@@Twoli' #idealy it should be an environment variable, but for simplicity in set up we are using this
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+server:
+  port: 9000

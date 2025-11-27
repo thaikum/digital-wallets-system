@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: Gateway
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: wallet-service
+              uri: http://localhost:9000
+              predicates:
+                - Path=/wallet-service/**
+              filters:
+                - StripPrefix=1
+
+server:
+  port: 8000

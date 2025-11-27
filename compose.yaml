@@ -1,0 +1,15 @@
+services:
+  mysql:
+    image: 'mysql:latest'
+    environment:
+      - 'MYSQL_DATABASE=digital_wallet'
+      - 'MYSQL_PASSWORD=@@Twoli'
+      - 'MYSQL_ROOT_PASSWORD=@@RootTwoli'
+      - 'MYSQL_USER=DigitalWalletSystem'
+    ports:
+      - '5506:3306'
+    volumes:
+      - mysql_wallet_data:/var/lib/mysql
+
+volumes:
+  mysql_wallet_data:
